@@ -9,11 +9,11 @@ export type DiskLocalConfigType = {
 };
 
 export type DiskS3ConfigType = {
-  key: string;
-  endpoint: string;
-  secret: string;
-  bucket: string;
-  region: string;
+  key?: string;
+  endpoint?: string;
+  secret?: string;
+  bucket?: string;
+  region?: string;
 };
 
 export type DiskGCSConfigType = {
